@@ -2,7 +2,7 @@
 
 Implementación de **Soft Actor-Critic** en PyTorch, entrenada en el entorno de control continuo **HalfCheetah-v5** (MuJoCo / Gymnasium).
 
-> El código lo desarrollé siguiendo el curso [IA de próxima generación: Aprendizaje profundo por refuerzo en PyTorch IV] (https://www.udemy.com/course/deep-reinforcement-learning-sac-ppo-in-pytorch/) de [Udemy], cuya implementación se basa en la estructura de [CleanRL](https://github.com/vwxyzjn/cleanrl). Este repositorio recoge mi versión, entrenamiento, depuración y evaluación, junto con lo que aprendí sobre cada componente del algoritmo.
+> El código lo desarrollé siguiendo el curso **IA de próxima generación: Aprendizaje profundo por refuerzo en PyTorch IV** (https://www.udemy.com/course/deep-reinforcement-learning-sac-ppo-in-pytorch/) de **Udemy**, cuya implementación se basa en la estructura de [CleanRL](https://github.com/vwxyzjn/cleanrl). Este repositorio recoge mi versión, entrenamiento, depuración y evaluación, junto con lo que aprendí sobre cada componente del algoritmo.
 
 Forma parte de mi formación en Deep Reinforcement Learning dentro de una **Beca de Colaboración** en [Universidad de Vigo], centrada en la ayuda inteligente en la toma de decisiones mediante un gemelo digital oceanográfico.
 
