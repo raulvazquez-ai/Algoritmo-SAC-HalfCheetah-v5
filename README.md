@@ -6,7 +6,7 @@ Implementación de **Soft Actor-Critic** en PyTorch, entrenada en el entorno de 
 
 Forma parte de mi formación en Deep Reinforcement Learning dentro de una **Beca de Colaboración** en **Universidad de Vigo**, centrada en la ayuda inteligente en la toma de decisiones mediante un gemelo digital oceanográfico.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/raulvazquez-ai/sac-halfcheetah-pytorch/blob/main/sac_halfcheetah.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/raulvazquez-ai/Algoritmo-SAC-HalfCheetah-v5/blob/main/sac_halfcheetah.ipynb)
 
 <p align="center">
   <img src="assets/halfcheetah_sac.gif" width="500" alt="Política SAC entrenada en HalfCheetah-v5">
@@ -77,8 +77,8 @@ La evaluación usa la **política determinista** (`tanh(μ)` reescalada al rango
 **En local:**
 
 ```bash
-git clone https://github.com/raulvazquez-ai/sac-halfcheetah-pytorch.git
-cd sac-halfcheetah-pytorch
+git clone https://github.com/raulvazquez-ai/Algoritmo-SAC-HalfCheetah-v5.git
+cd Algoritmo-SAC-HalfCheetah-v5
 pip install -r requirements.txt
 jupyter notebook sac_halfcheetah.ipynb
 ```
