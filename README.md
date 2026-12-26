@@ -107,7 +107,7 @@ PyTorch · Gymnasium 1.2 (MuJoCo) · Stable-Baselines3 (solo para la clase `Repl
 
 ## Autor
 
-Raúl Vázquez Arévalo · [LinkedIn](www.linkedin.com/in/raulvazquezarevalo)
+Raúl Vázquez Arévalo · [LinkedIn](https://www.linkedin.com/in/raulvazquezarevalo)
 
 ## Licencia
 
