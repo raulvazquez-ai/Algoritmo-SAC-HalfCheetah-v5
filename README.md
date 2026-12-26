@@ -2,11 +2,11 @@
 
 Implementación de **Soft Actor-Critic** en PyTorch, entrenada en el entorno de control continuo **HalfCheetah-v5** (MuJoCo / Gymnasium).
 
-> El código lo desarrollé siguiendo el curso [[Nombre del curso]]([enlace al curso]) de [[Autor / plataforma]], cuya implementación se basa en la estructura de [CleanRL](https://github.com/vwxyzjn/cleanrl). Este repositorio recoge mi versión, entrenamiento, depuración y evaluación, junto con lo que aprendí sobre cada componente del algoritmo.
+> El código lo desarrollé siguiendo el curso [IA de próxima generación: Aprendizaje profundo por refuerzo en PyTorch IV] (https://www.udemy.com/course/deep-reinforcement-learning-sac-ppo-in-pytorch/) de [Udemy], cuya implementación se basa en la estructura de [CleanRL](https://github.com/vwxyzjn/cleanrl). Este repositorio recoge mi versión, entrenamiento, depuración y evaluación, junto con lo que aprendí sobre cada componente del algoritmo.
 
-Forma parte de mi formación en Deep Reinforcement Learning dentro de una **Beca de Colaboración** en [Universidad / Departamento], centrada en la toma de decisiones y la conducción autónoma en operaciones de carga y descarga de buques.
+Forma parte de mi formación en Deep Reinforcement Learning dentro de una **Beca de Colaboración** en [Universidad de Vigo], centrada en la ayuda inteligente en la toma de decisiones mediante un gemelo digital oceanográfico.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/[TU_USUARIO]/sac-halfcheetah-pytorch/blob/main/sac_halfcheetah.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/raulvazquez-ai/sac-halfcheetah-pytorch/blob/main/sac_halfcheetah.ipynb)
 
 <p align="center">
   <img src="assets/halfcheetah_sac.gif" width="500" alt="Política SAC entrenada en HalfCheetah-v5">
@@ -77,7 +77,7 @@ La evaluación usa la **política determinista** (`tanh(μ)` reescalada al rango
 **En local:**
 
 ```bash
-git clone https://github.com/[TU_USUARIO]/sac-halfcheetah-pytorch.git
+git clone https://github.com/raulvazquez-ai/sac-halfcheetah-pytorch.git
 cd sac-halfcheetah-pytorch
 pip install -r requirements.txt
 jupyter notebook sac_halfcheetah.ipynb
@@ -107,7 +107,7 @@ PyTorch · Gymnasium 1.2 (MuJoCo) · Stable-Baselines3 (solo para la clase `Repl
 
 ## Autor
 
-[Tu nombre] · [LinkedIn](https://www.linkedin.com/in/[tu-perfil])
+Raúl Vázquez Arévalo · [LinkedIn](www.linkedin.com/in/raulvazquezarevalo)
 
 ## Licencia
 
