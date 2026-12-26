@@ -72,7 +72,7 @@ La evaluación usa la **política determinista** (`tanh(μ)` reescalada al rango
 
 ## Cómo ejecutarlo
 
-**En Colab (recomendado):** pulsa el botón "Open in Colab" y ejecuta todas las celdas. Con GPU, el entrenamiento de 50k pasos tarda unos [X] minutos.
+**En Colab (recomendado):** pulsa el botón "Open in Colab" y ejecuta todas las celdas.
 
 **En local:**
 
